@@ -1,0 +1,37 @@
+# Environment / secrets
+.env
+
+# Raw and processed data (do not commit data, only code).
+# Contents are ignored; empty folders are preserved via .gitkeep files.
+data/raw/*
+data/processed/*
+data/results/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/results/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+build/
+dist/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local tool settings (machine-specific)
+.claude/settings.local.json
