@@ -35,3 +35,6 @@ Thumbs.db
 
 # Local tool settings (machine-specific)
 .claude/settings.local.json
+
+# Project spec (kept local, not published)
+CLAUDE.md
